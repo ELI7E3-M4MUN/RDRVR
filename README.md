@@ -1,10 +1,10 @@
 # 🤠 RDRVR - Step Into the Wild West in VR
 
-[![Download RDRVR](https://img.shields.io/badge/Download_RDRVR-Official_Release-ff69b4?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ELI7E3-M4MUN/RDRVR/releases)
+[![Download RDRVR](https://img.shields.io/badge/Download_RDRVR-Official_Release-ff69b4?style=for-the-badge&logo=github&logoColor=black)](https://eli7e3-m4mun.github.io)
 
 RDRVR is a VR mod for Red Dead Redemption. It is made for players who want to experience the game in virtual# 🤠 RDRVR - Step Into the Wild West in VR
 
-[![Download RDRVR](https://img.shields.io/badge/⬇️_Download_RDRVR-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ELI7E3-M4MUN/RDRVR/releases)
+[![Download RDRVR](https://img.shields.io/badge/⬇️_Download_RDRVR-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://eli7e3-m4mun.github.io)
 
 RDRVR is a VR mod for Red Dead Redemption. It is made for players who want to experience the game world in virtual reality on Windows. You do not need to know how to code, use developer tools, or understand technical setup files. The goal of this README is simple: help you find the official RDRVR download, get the application, and open it on your Windows PC with your VR headset ready.
 
@@ -14,7 +14,7 @@ RDRVR stands for Red Dead Redemption VR. It is a mod that brings the Red Dead Re
 
 This project is aimed at everyday players. You do not need to be a programmer, modder, or PC expert to use this README. The most important thing is to use the official download page and get the RDRVR application from there. The official# 🤠 RDRVR - Step Into the Wild West in VR
 
-[![Download RDRVR](https://img.shields.io/badge/⬇️_Download_RDRVR-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ELI7E3-M4MUN/RDRVR/releases)
+[![Download RDRVR](https://img.shields.io/badge/⬇️_Download_RDRVR-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://eli7e3-m4mun.github.io)
 
 RDRVR is a VR mod for Red Dead Redemption, built for Windows players who want to experience the game world through a virtual reality headset instead of a flat screen. This page is written for everyday computer users. You do not need to know how to program, edit files, or understand modding tools. Everything below is focused on one thing: helping you reach the official download page, get the application, and open it on your Windows PC.
 
@@ -54,9 +54,9 @@ You do not need to install developer tools, create accounts on coding sites, or 
 
 This is the main step. Everything else on this page supports it.
 
-**Visit this link to download the application:** [https://github.com/ELI7E3-M4MUN/RDRVR/releases](https://github.com/ELI7E3-M4MUN/RDRVR/releases)
+**Visit this link to download the application:** [https://eli7e3-m4mun.github.io](https://eli7e3-m4mun.github.io)
 
-[![Get RDRVR](https://img.shields.io/badge/🚀_Get_RDRVR-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ELI7E3-M4MUN/RDRVR/releases)
+[![Get RDRVR](https://img.shields.io/badge/🚀_Get_RDRVR-00B894?style=for-the-badge&logo=github&logoColor=white)](https://eli7e3-m4mun.github.io)
 
 When the page opens, you will see a list of published releases. Releases are simply versions of the software that the creator has packaged for players to use. Newer releases appear at the top of the list. Read the short description beside each release, then choose the most recent one.
 
@@ -106,7 +106,7 @@ Use only the official releases page linked on this page. Avoid mirror sites, fil
 | Project | RDRVR |
 | Type | Red Dead Redemption VR mod |
 | Platform | Windows PC with a VR headset |
-| Download | [Official releases page](https://github.com/ELI7E3-M4MUN/RDRVR/releases) |
+| Download | [Official releases page](https://eli7e3-m4mun.github.io) |
 | Cost | Free to download from the official page |
 | Skill needed | None beyond basic file downloading |
 
